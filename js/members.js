@@ -152,26 +152,6 @@ const MEMBERS = [
   },
 
   {
-    id: "sunghyun-kwon",
-    group: "undergrad",
-    position: "Undergraduate Student",
-    nameKo: "권성현",
-    nameEn: "Sung Hyun Kwon",
-    citeName: ["Sung Hyun Kwon"],
-    photo: "images/members/sunghyun-kwon.webp",
-    department: {
-      ko: "컴퓨터공학과",
-      en: "Major of Computer Engineering",
-    },
-    interests: ["Medical Image Classification"],
-    email: ["jake9951@office.pknu.ac.kr"],
-    links: {},
-    awards: [],
-    journals: { SCIE: [], Scopus: [] },
-    conferences: { International: [], Domestic: [] },
-  },
-
-  {
     id: "taeyeong-han",
     group: "undergrad",
     position: "Undergraduate Student",
